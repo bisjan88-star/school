@@ -1,7 +1,6 @@
 import './style.css'
 import './main.css'
 import { setupSupabase } from '@/lib/supabase';
-import { setupIndexedDB } from '@/lib/indexeddb';
 import { CloudBackupManager } from '@/lib/cloud-backup';
 import { useAuth } from '@/hooks/useAuth';
 import { useStore } from '@/store/useStore';
@@ -19,7 +18,6 @@ const queryClient = new QueryClient({
 });
 
 // Initialize services
-setupIndexedDB();
 setupSupabase();
 
 const supabase = setupSupabase();

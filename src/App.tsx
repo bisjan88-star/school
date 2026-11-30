@@ -1,5 +1,4 @@
 import { setupSupabase } from '@/lib/supabase';
-import { setupIndexedDB } from '@/lib/indexeddb';
 import { CloudBackupManager } from '@/lib/cloud-backup';
 import { useAuth } from '@/hooks/useAuth';
 import { useStore } from '@/store/useStore';
@@ -7,7 +6,6 @@ import { useEffect, useState } from 'react';
 
 // Initialize all services on app start
 useEffect(() => {
-  setupIndexedDB();
   setupSupabase();
   const cloudBackup = new CloudBackupManager();
   cloudBackup.init();
