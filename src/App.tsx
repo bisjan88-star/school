@@ -66,7 +66,7 @@ function App() {
             {user?.email ? (
               <span>Logged in as {user.email}</span>
             ) : (
-              <button onClick={() => /* sign in */} className="underline text-gray-200">Sign in</button>
+              <button onClick={() => window.alert('Sign in clicked')} className="underline text-gray-200">Sign in</button>
             )}
           </div>
         </div>
