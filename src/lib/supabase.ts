@@ -85,3 +85,9 @@ export const downloadBackupFromCloud = async (userId: string) => {
 };
 
 export default supabase;
+
+// Setup function to initialize Supabase services
+// Returns the supabase client for use across the app
+export const setupSupabase = () => {
+  return supabase;
+};
